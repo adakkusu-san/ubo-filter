@@ -2,7 +2,7 @@
 ! Expires: 1 weeks
 ! Description: These are the filters I use / may have to make separate files at some point
 ! Homepage: https://github.com/adakkusu-san/ubo-filter
-! Last modified: 2026-02-25 10:11 AM
+! Last modified: 2026-11-24 02:56 PM
 
 ! [start] generic
 
@@ -34,7 +34,35 @@ x.com##[aria-label*="is hosting"]
 x.com##[aria-label*="is listening"]
 x.com##[aria-label*="is speaking"]
 
+! idk if the above ones still work but whatever
+
+! sidebar right (again)
+x.com##[id="urt:explore-sidebar:5"]
+x.com##[aria-label="Expand Grok"]
+x.com##[aria-label="Chat"]
+
 ! [end]
+
+
+! [start] steam
+
+! this stuff makes the device lag quite badly
+! more to be added
+||*.steamstatic.com/community_assets/*.webm
+||*.steamstatic.com/community_assets/*/*.webm
+||*.steamstatic.com/community_assets/*.mp4
+||*.steamstatic.com/community_assets/*/*.mp4
+
+! [end]
+
+
+! [start] dART
+
+! animated thing that distracts me
+||deviantart.com/_nsfgfb/$subdocument
+
+! [end]
+
 
 ! [start] wip
 
