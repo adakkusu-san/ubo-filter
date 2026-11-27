@@ -41,6 +41,11 @@ x.com##[id="urt:explore-sidebar:5"]
 x.com##[aria-label="Expand Grok"]
 x.com##[aria-label="Chat"]
 
+! these things caused a memory leak (??? is that true?)
+x.com##[aria-label="Get Grok Bot with X Premium"]
+x.com##[data-fleetline-rows="true"]
+x.com##[class="spaces-waveform"]
+
 ! [end]
 
 
