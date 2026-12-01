@@ -46,6 +46,10 @@ x.com##[aria-label="Get Grok Bot with X Premium"]
 x.com##[data-fleetline-rows="true"]
 x.com##[class="spaces-waveform"]
 
+! better solution needed
+x.com##[href^="/i/trending/"]
+x.com##.px-1>section>h2.sr-only:has-text('Trending now')+div
+
 ! [end]
 
 
